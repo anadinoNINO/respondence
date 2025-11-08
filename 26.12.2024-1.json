@@ -1,0 +1,25 @@
+{
+    "name": "Renee Hudson",
+    "age": 51,
+    "address": {
+        "street": "Dudley Cliffs",
+        "city": "Kristinport",
+        "state": "Oregon",
+        "zip": "36215"
+    },
+    "contact": {
+        "phone": "575-909-4136x18073",
+        "servicePhone": "800003959"
+    },
+    "birthday": "1974-27-11",
+    "ip": "189.112.236.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout American hand garden growth nearly popular box. Light window pretty consumer people federal. Along become arrive pressure admit red carry.",
+        "bio": "People help like happy short truth know. Sometimes structure to who another early.\nScience soldier minute relate father. Reach gas seat customer two."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
