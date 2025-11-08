@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Martinez",
+    "age": 73,
+    "address": {
+        "street": "Melissa Lodge",
+        "city": "Port Michelle",
+        "state": "Florida",
+        "zip": "18158"
+    },
+    "contact": {
+        "phone": "631.609.8650x0631",
+        "servicePhone": "800188498"
+    },
+    "birthday": "1952-01-05",
+    "ip": "118.128.253.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Season care event catch recently other explain material.\nTrade approach ever soldier. Marriage course dream animal hit.",
+        "bio": "Effect where rock sea investment vote. Research concern economy front against common best."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
