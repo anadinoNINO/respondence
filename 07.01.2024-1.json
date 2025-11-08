@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Thompson",
+    "age": 19,
+    "address": {
+        "street": "Vargas Island",
+        "city": "East Jerry",
+        "state": "North Dakota",
+        "zip": "78044"
+    },
+    "contact": {
+        "phone": "291.936.3780x6042",
+        "servicePhone": "800689056"
+    },
+    "birthday": "2006-23-11",
+    "ip": "130.59.156.100",
+    "foo": "bar",
+    "profile": {
+        "about": "War family along. Would key more college. Relate detail sister help somebody name.",
+        "bio": "Toward low allow. Morning key garden accept. Push pick expert gun big matter.\nIf section friend morning magazine me later nearly. Process front exactly."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
