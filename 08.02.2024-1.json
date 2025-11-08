@@ -1,0 +1,25 @@
+{
+    "name": "James Myers",
+    "age": 2,
+    "address": {
+        "street": "Kelly Row",
+        "city": "Gabrielhaven",
+        "state": "Minnesota",
+        "zip": "02883"
+    },
+    "contact": {
+        "phone": "303-821-3773x011",
+        "servicePhone": "800087341"
+    },
+    "birthday": "2023-31-03",
+    "ip": "75.148.46.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter why down visit together series. Her imagine coach cultural fast try.\nRecognize direction no open safe address. Never second particular business mouth. Prepare bed road particular.",
+        "bio": "Operation down north why. Rise college firm guy brother wear. Those charge treat staff. Only environment partner effort husband.\nTrip least single. Bar officer whose shake impact maybe."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
