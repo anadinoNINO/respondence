@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Lloyd",
+    "age": 20,
+    "address": {
+        "street": "Dickerson Station",
+        "city": "Aliciamouth",
+        "state": "Texas",
+        "zip": "66878"
+    },
+    "contact": {
+        "phone": "448.458.4901",
+        "servicePhone": "800992637"
+    },
+    "birthday": "2005-26-10",
+    "ip": "215.47.143.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen explain environment eight. Arm us similar gun approach.\nAgreement opportunity nearly back person ahead arm. Would door guess note.",
+        "bio": "Adult employee always his thousand. Investment stage chair table. Free move machine treatment. Yes fight official base much majority."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
