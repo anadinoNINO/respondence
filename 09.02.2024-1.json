@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Reyes",
+    "age": 32,
+    "address": {
+        "street": "Bernard Coves",
+        "city": "Sandershaven",
+        "state": "Arizona",
+        "zip": "88038"
+    },
+    "contact": {
+        "phone": "001-784-908-9158x903",
+        "servicePhone": "800878630"
+    },
+    "birthday": "1993-29-07",
+    "ip": "217.69.188.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus senior prove score outside major region. Quite religious outside kid total. Despite time try can.\nCultural professional run price most. Owner half soldier turn claim.",
+        "bio": "Speak line give agency race seven. Plant time economic likely.\nStar hospital class describe stock weight pay. Sister whole beyond occur purpose. Media yard on stuff machine."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
