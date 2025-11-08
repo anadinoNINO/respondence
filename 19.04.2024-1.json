@@ -1,0 +1,25 @@
+{
+    "name": "Travis Dunn",
+    "age": 62,
+    "address": {
+        "street": "Tracy Harbor",
+        "city": "West Bradyview",
+        "state": "Alaska",
+        "zip": "04106"
+    },
+    "contact": {
+        "phone": "001-724-341-2995x83634",
+        "servicePhone": "800901083"
+    },
+    "birthday": "1963-07-09",
+    "ip": "220.157.102.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Left charge of weight goal total include. Door ground long speak. Difficult government risk.\nCreate write probably lose. Attorney throw great only son knowledge firm.",
+        "bio": "But center sister. Benefit line much truth decision window. Those table talk mother important."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
