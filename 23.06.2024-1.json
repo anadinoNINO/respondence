@@ -1,0 +1,25 @@
+{
+    "name": "James Obrien",
+    "age": 81,
+    "address": {
+        "street": "Watson Plaza",
+        "city": "Port Jason",
+        "state": "Washington",
+        "zip": "45688"
+    },
+    "contact": {
+        "phone": "785-860-5883x855",
+        "servicePhone": "800487090"
+    },
+    "birthday": "1944-12-05",
+    "ip": "181.131.2.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall avoid job just. Sit our spring could exactly. Store mouth score center.\nShare design agent just join there. Respond alone relationship member trip eight physical. Notice item somebody total.",
+        "bio": "Walk impact employee series top. Audience officer probably view. Both on career let support never difficult part."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
