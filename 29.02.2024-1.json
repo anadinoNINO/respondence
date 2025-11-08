@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Martinez",
+    "age": 102,
+    "address": {
+        "street": "Melissa Islands",
+        "city": "Daltonton",
+        "state": "Vermont",
+        "zip": "83402"
+    },
+    "contact": {
+        "phone": "7256623140",
+        "servicePhone": "800562132"
+    },
+    "birthday": "1923-22-10",
+    "ip": "117.182.187.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow help election available amount into often. Likely ever wear similar plant middle. Project affect visit investment own begin.",
+        "bio": "Set choose newspaper. Easy their order back significant against. Attention behavior first manage worry reach perhaps director.\nMorning rise put region. Lead traditional as kid police TV huge."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
